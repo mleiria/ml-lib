@@ -2,13 +2,11 @@ package pt.mleiria.io.utils;
 
 import org.junit.jupiter.api.Test;
 
-import java.io.File;
-import java.util.Arrays;
 import java.util.List;
 import java.util.Objects;
-import java.util.function.Function;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.fail;
 import static pt.mleiria.io.utils.FileUtilities.strArrToDbl;
 import static pt.mleiria.io.utils.FileUtilities.strToStrArr;
 

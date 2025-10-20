@@ -1,20 +1,57 @@
 package pt.mleiria.core;
 
-public final class StopWatch {
+import java.util.ArrayList;
 
-    private final long start;
+public final class StopWatch {
+    // Record multiple running times.
+    private ArrayList<Double> times;
+    private long tik;
 
     public StopWatch() {
-        start = System.nanoTime();
+        times = new ArrayList<>();
+        start();
     }
 
-    /**
-     * Calculates the elapsed time in milliseconds since the start of the function.
-     *
-     * @return the elapsed time in milliseconds
-     */
-    public String elapsedTime() {
-        final long duration = (System.nanoTime() - start) / 1_000_000;
-        return " {Running Time: " + duration + " msecs";
+    public void start() {
+        tik = System.nanoTime();
+    }
+
+    public double stop() {
+        times.add(nanoToSec(System.nanoTime() - tik));
+        return times.get(times.size() - 1);
+    }
+
+    public ArrayList<Double> getTimes() {
+        return times;
+    }
+
+    // Return average time
+    public double avg() {
+        return sum() / times.size();
+    }
+
+    // Return the sum of time
+    public double sum() {
+        double sum = 0;
+        for (double d : times) {
+            sum += d;
+        }
+        return sum;
+    }
+
+    // Return the accumulated times
+    public ArrayList<Double> cumSum() {
+        ArrayList<Double> cumsumList = new ArrayList<>();
+        double currentSum = 0;
+        for (Double d : times) {
+            currentSum += d;
+            cumsumList.add(currentSum);
+        }
+        return cumsumList;
+    }
+
+    // Convert nano seconds to seconds
+    private double nanoToSec(long nanosec) {
+        return (double) nanosec / 1E9;
     }
 }
