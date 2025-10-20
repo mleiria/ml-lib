@@ -22,8 +22,6 @@ d
 4src/main/java/pt/mleiria/io/utils/ViewUtilities.java,2/f/2fe6bf53517f149e9c0c5389e85c8d45cf3500fc
 l
 <src/main/java/pt/mleiria/collections/immutable/TailCall.java,7/f/7fbb79608e5081a8c1cd26d39c522a0fc1a85b81
-X
-(src/main/java/pt/mleiria/Executable.java,c/e/ce198871d570793609a1210bfb7e218010bb587d
 Q
 !src/main/java/pt/mleiria/App.java,7/9/791cbd47e56f050a6d600174b95da3deb9875649
 `
@@ -38,3 +36,7 @@ l
 <src/test/java/pt/mleiria/collections/immutable/ListTest.java,e/3/e3bf8cbd99fe57f2382ca52f2e36f0775a0ecbc5
 9
 	README.md,8/e/8ec9a00bfd09b3190ac6b22251dbb1aa95a0579d
+a
+1src/test/java/pt/mleiria/io/utils/OptionTest.java,6/2/6270360509cfb2950ee8bc466be2e35872c45abd
+]
+-src/main/java/pt/mleiria/io/utils/Option.java,b/f/bf3c362c1e37b708766b1ff7b6baf176d7d02d83

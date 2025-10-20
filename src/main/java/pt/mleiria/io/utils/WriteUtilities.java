@@ -29,7 +29,7 @@ public class WriteUtilities {
                     e.printStackTrace();
                 }
             });
-            LOG.info("Successfully wrote to the file.");
+            //LOG.info("Successfully wrote to the file.");
         } catch (IOException e) {
             LOG.severe("An error occurred.");
             e.printStackTrace();
