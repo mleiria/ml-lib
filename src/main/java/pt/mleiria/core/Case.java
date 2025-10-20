@@ -1,7 +1,6 @@
 package pt.mleiria.core;
 
 import pt.mleiria.core.validation.Result;
-import pt.mleiria.dto.Pair;
 import pt.mleiria.dto.Tuple;
 
 import java.util.function.Supplier;
